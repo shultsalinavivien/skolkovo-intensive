@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# служебные файлы редактора
+.claude/
+.impeccable/
+
+# служебный файл дизайн-линтера
+PRODUCT.md
